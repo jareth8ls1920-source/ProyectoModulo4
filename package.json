@@ -72,11 +72,12 @@
     "karma-jasmine-html-reporter": "1.5.1",
     "karma-junit-reporter": "2.0.1",
     "karma-sourcemap-loader": "0.3.7",
-    "karma-webpack": "4.0.2",
+    "karma-webpack": "2.0.13",
     "null-loader": "0.1.1",
     "protractor": "5.4.4",
     "ts-loader": "3.5.0",
     "ts-node": "3.3.0",
+    "webpack": "3.12.0",
     "typescript": "2.6.2"
   },
   "description": "FotoMapa - Proyecto Módulo 4: capacidades nativas, Firebase, social-share, cámara, Google Maps, Redux y tests con Jasmine/Karma.",

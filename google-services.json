@@ -1,15 +1,13 @@
 {
-  "_comment": "PLACEHOLDER -> Reemplazá este archivo por el que descargás desde tu consola de Firebase (Configuración del proyecto > Tus apps > Android > Descargar google-services.json). El package_name debe coincidir con el id del widget en config.xml: io.proyecto.fotomapa",
   "project_info": {
-    "project_number": "TU_PROJECT_NUMBER",
-    "firebase_url": "https://TU-PROYECTO.firebaseio.com",
-    "project_id": "tu-proyecto-id",
-    "storage_bucket": "tu-proyecto-id.appspot.com"
+    "project_number": "1080790181767",
+    "project_id": "modulo4-ae3ef",
+    "storage_bucket": "modulo4-ae3ef.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:TU_PROJECT_NUMBER:android:TU_APP_ID",
+        "mobilesdk_app_id": "1:1080790181767:android:b8abd656de33e601ca5522",
         "android_client_info": {
           "package_name": "io.proyecto.fotomapa"
         }
@@ -17,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "TU_API_KEY_DE_FIREBASE"
+          "current_key": "AIzaSyADoxrT2DkPchF3Fxw0S3P8jkNCxhTZlzk"
         }
       ],
       "services": {

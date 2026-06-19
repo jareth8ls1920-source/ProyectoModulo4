@@ -14,7 +14,11 @@ module.exports = {
         test: /\.ts$/,
         loaders: [
           {
-            loader: 'ts-loader'
+            loader: 'ts-loader',
+            // transpileOnly evita el chequeo de tipos durante los tests
+            // (no hace falta para ejecutar las specs) y elimina los falsos
+            // errores TS2304 de los globals de Jasmine en este setup.
+            options: { transpileOnly: true }
           },
           'angular2-template-loader'
         ]

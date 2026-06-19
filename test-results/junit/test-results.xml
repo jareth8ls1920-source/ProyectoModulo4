@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<testsuite name="HeadlessChrome 149.0.0 (Windows 10.0.0)" package="fotomapa" timestamp="2026-06-19T04:34:50" id="0" hostname="jareth" tests="8" errors="0" failures="0" time="0.008">
+  <properties>
+    <property name="browser.fullName" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/149.0.0.0 Safari/537.36"/>
+  </properties>
+  <testcase name="photosReducer (Redux) debería devolver el estado inicial ante una acción desconocida" time="0.003" classname=".photosReducer (Redux)"/>
+  <testcase name="photosReducer (Redux) ADD_PHOTO debería agregar una foto al estado" time="0.001" classname=".photosReducer (Redux)"/>
+  <testcase name="photosReducer (Redux) CLEAR_PHOTOS debería vaciar la lista de fotos" time="0.001" classname=".photosReducer (Redux)"/>
+  <testcase name="photosReducer (Redux) UPDATE_CAPTION no debería tocar las demás fotos" time="0.001" classname=".photosReducer (Redux)"/>
+  <testcase name="photosReducer (Redux) REMOVE_PHOTO debería eliminar la foto cuyo id coincide" time="0.001" classname=".photosReducer (Redux)"/>
+  <testcase name="photosReducer (Redux) ADD_PHOTO no debería mutar el estado anterior (inmutabilidad)" time="0" classname=".photosReducer (Redux)"/>
+  <testcase name="photosReducer (Redux) UPDATE_CAPTION debería actualizar el caption de la foto indicada" time="0.001" classname=".photosReducer (Redux)"/>
+  <testcase name="photosReducer (Redux) REMOVE_PHOTO no debería cambiar el estado si el id no existe" time="0" classname=".photosReducer (Redux)"/>
+  <system-out>
+    <![CDATA[
+]]>
+  </system-out>
+  <system-err/>
+</testsuite>
