@@ -98,7 +98,7 @@
       },
       "cordova-plugin-firebase": {},
       "cordova-plugin-googlemaps": {
-        "API_KEY_FOR_ANDROID": "AIzaSyDzJxKVlYFKf-jYqkGoWo0wv1TZhOiXSpA",
+        "API_KEY_FOR_ANDROID": "AIzaSyBr1hjPpNPgPdiazSx8mtu5M6LS6xTX3o8",
         "API_KEY_FOR_IOS": "TU_API_KEY_DE_GOOGLE_MAPS_IOS"
       }
     },
