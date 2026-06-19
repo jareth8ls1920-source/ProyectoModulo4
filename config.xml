@@ -40,7 +40,7 @@
     <plugin name="cordova-plugin-x-socialsharing" spec="5.6.8" />
     <plugin name="cordova-plugin-firebase" spec="2.0.5" />
     <plugin name="cordova-plugin-googlemaps" spec="2.6.2">
-        <variable name="API_KEY_FOR_ANDROID" value="TU_API_KEY_DE_GOOGLE_MAPS_ANDROID" />
+        <variable name="API_KEY_FOR_ANDROID" value="AIzaSyDzJxKVlYFKf-jYqkGoWo0wv1TZhOiXSpA" />
         <variable name="API_KEY_FOR_IOS" value="TU_API_KEY_DE_GOOGLE_MAPS_IOS" />
     </plugin>
 </widget>
