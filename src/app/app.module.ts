@@ -15,6 +15,7 @@ import { MapPage } from '../pages/map/map';
 import { Camera } from '@ionic-native/camera';
 import { SocialSharing } from '@ionic-native/social-sharing';
 import { Firebase } from '@ionic-native/firebase';
+import { GoogleMaps } from '@ionic-native/google-maps';
 
 import { FcmProvider } from '../providers/fcm/fcm';
 import { SharingProvider } from '../providers/sharing/sharing';
@@ -46,6 +47,7 @@ import { AppState, rootReducer, INITIAL_STATE } from '../store/app.state';
     Camera,
     SocialSharing,
     Firebase,
+    GoogleMaps,
     FcmProvider,
     SharingProvider,
     { provide: ErrorHandler, useClass: IonicErrorHandler }

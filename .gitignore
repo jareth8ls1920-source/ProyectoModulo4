@@ -11,8 +11,12 @@
 /.tmp/
 /.versions/
 
-# Salida de los tests
-/test-results/
+# Salida de los tests (se ignora todo menos el reporte JUnit, que se versiona
+# como evidencia de que el Karma JUnit Reporter genera su archivo de salida).
+/test-results/*
+!/test-results/junit/
+/test-results/junit/*
+!/test-results/junit/test-results.xml
 /coverage/
 
 # Logs
